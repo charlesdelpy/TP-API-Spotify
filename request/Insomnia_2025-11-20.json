@@ -1,0 +1,591 @@
+{
+  "type": "collection.insomnia.rest/5.0",
+  "name": "My first collection",
+  "meta": {
+    "id": "wrk_0ebf27f3ac6b4e9e80c9f0511cd600e4",
+    "created": 1763370117283,
+    "modified": 1763370117283,
+    "description": ""
+  },
+  "collection": [
+    {
+      "url": "https://api.spotify.com/v1/artists/2UwqpfQtNuhBwviIC0f2ie?si=tRf4qMvFTYyb2v7mOzjaUg",
+      "name": "request damso",
+      "meta": {
+        "id": "req_6b3265084d1d4d41a916846c8e111790",
+        "created": 1763627240414,
+        "modified": 1763628969297,
+        "isPrivate": false,
+        "description": "",
+        "sortKey": -1763627240414
+      },
+      "method": "GET",
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/12.0.0",
+          "id": "pair_25775295f4a54c95a5b267a62feebbac"
+        },
+        {
+          "id": "pair_ac21a58ec4b34d51919dc43bccf7d934",
+          "name": "Authorization",
+          "value": "Bearer BQCYgKrbPmdomcuCCbxSygPPaPm1nd9d6w0fd7iLiGCxktNjlBvv_vh6LAyL-REiUFSHCqdt0_G8SDRXjXMZ4FSn4PQbgITjvETeiK0pl1ZowQ6Bxhv-_nMmb-ooMdTorx_9wuseWPM",
+          "description": "",
+          "disabled": false
+        }
+      ],
+      "settings": {
+        "renderRequestBody": true,
+        "encodeUrl": true,
+        "followRedirects": "global",
+        "cookies": {
+          "send": true,
+          "store": true
+        },
+        "rebuildPath": true
+      }
+    },
+    {
+      "url": "https://accounts.spotify.com/api/token",
+      "name": "request token",
+      "meta": {
+        "id": "req_9a026107f27b47c895e1ddc90710a11e",
+        "created": 1763628169649,
+        "modified": 1763628759361,
+        "isPrivate": false,
+        "description": "",
+        "sortKey": -1763628169649
+      },
+      "method": "POST",
+      "body": {
+        "mimeType": "application/x-www-form-urlencoded",
+        "params": [
+          {
+            "id": "pair_584ab014305c43faa0fe9ffa097c32d9",
+            "name": "grant_type",
+            "value": "client_credentials",
+            "description": "",
+            "disabled": false
+          },
+          {
+            "id": "pair_e14f2978713146eeb629657885fe95e2",
+            "name": "client_id",
+            "value": "3d4eca7820c842d88d2e454fd6f0169c",
+            "description": "",
+            "disabled": false
+          },
+          {
+            "id": "pair_00e8f6356aad46e79141522daa8a36b2",
+            "name": "client_secret",
+            "value": "330f9137cda24e9bb97c6dea4ddd28e9",
+            "description": "",
+            "disabled": false
+          }
+        ]
+      },
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/x-www-form-urlencoded"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/12.0.0",
+          "id": "pair_9461cf70e73e45d69dae665103722c3f"
+        }
+      ],
+      "settings": {
+        "renderRequestBody": true,
+        "encodeUrl": true,
+        "followRedirects": "global",
+        "cookies": {
+          "send": true,
+          "store": true
+        },
+        "rebuildPath": true
+      }
+    },
+    {
+      "url": "https://api.spotify.com/v1/artists/2UwqpfQtNuhBwviIC0f2ie/albums",
+      "name": "album damso",
+      "meta": {
+        "id": "req_0944a96506bd4d1abc885d60d923ce73",
+        "created": 1763628924696,
+        "modified": 1763631209835,
+        "isPrivate": false,
+        "description": "",
+        "sortKey": -1763628924696
+      },
+      "method": "GET",
+      "parameters": [
+        {
+          "id": "pair_c33a370e679a407f85c497bf70f34205",
+          "name": "",
+          "value": "",
+          "description": "",
+          "disabled": false
+        }
+      ],
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/12.0.0",
+          "id": "pair_8dded55b63a441d193750fffff9b8582"
+        },
+        {
+          "id": "pair_1bd4fc9433d04f1a80c78ddba9305a35",
+          "name": "authorization",
+          "value": "Bearer BQCYgKrbPmdomcuCCbxSygPPaPm1nd9d6w0fd7iLiGCxktNjlBvv_vh6LAyL-REiUFSHCqdt0_G8SDRXjXMZ4FSn4PQbgITjvETeiK0pl1ZowQ6Bxhv-_nMmb-ooMdTorx_9wuseWPM",
+          "description": "",
+          "disabled": false
+        }
+      ],
+      "settings": {
+        "renderRequestBody": true,
+        "encodeUrl": true,
+        "followRedirects": "global",
+        "cookies": {
+          "send": true,
+          "store": true
+        },
+        "rebuildPath": true
+      }
+    },
+    {
+      "url": "https://api.spotify.com/v1/albums/4beTtJKeg3ITJsiVuxkiV0/tracks?limit=5",
+      "name": "5 tracks damso",
+      "meta": {
+        "id": "req_e6fca78f6e834c39a869975dfc5c635d",
+        "created": 1763629821000,
+        "modified": 1763631223714,
+        "isPrivate": false,
+        "description": "",
+        "sortKey": -1763629821000
+      },
+      "method": "GET",
+      "body": {
+        "mimeType": "application/x-www-form-urlencoded"
+      },
+      "parameters": [
+        {
+          "id": "pair_59407719b30d4fbcbb46a57f3160b723",
+          "name": "",
+          "value": "",
+          "description": "",
+          "disabled": false
+        }
+      ],
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/12.0.0",
+          "id": "pair_ec426aa2805e43d2a1d58b784706d4eb",
+          "disabled": false
+        },
+        {
+          "id": "pair_3e850f1e7de74308bb1d33404a3413b4",
+          "name": "Authorization",
+          "value": "Bearer BQCYgKrbPmdomcuCCbxSygPPaPm1nd9d6w0fd7iLiGCxktNjlBvv_vh6LAyL-REiUFSHCqdt0_G8SDRXjXMZ4FSn4PQbgITjvETeiK0pl1ZowQ6Bxhv-_nMmb-ooMdTorx_9wuseWPM",
+          "description": "",
+          "disabled": false
+        }
+      ],
+      "settings": {
+        "renderRequestBody": true,
+        "encodeUrl": true,
+        "followRedirects": "global",
+        "cookies": {
+          "send": true,
+          "store": true
+        },
+        "rebuildPath": true
+      }
+    },
+    {
+      "url": "https://api.spotify.com/v1/tracks/6nkFbmDY84a9rejFSbIMdj?si=885e0b258033408f",
+      "name": "impardonnable",
+      "meta": {
+        "id": "req_918679efc43a4ec7b6dda7c64ded39f1",
+        "created": 1763631234067,
+        "modified": 1763631581775,
+        "isPrivate": false,
+        "description": "",
+        "sortKey": -1763631234067
+      },
+      "method": "GET",
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/12.0.0",
+          "id": "pair_096b09e800174f22b07e01ce6030185e"
+        },
+        {
+          "id": "pair_bad3d33bf6f04863b98ab89d91e4ee86",
+          "name": "authorization",
+          "value": "Bearer BQCYgKrbPmdomcuCCbxSygPPaPm1nd9d6w0fd7iLiGCxktNjlBvv_vh6LAyL-REiUFSHCqdt0_G8SDRXjXMZ4FSn4PQbgITjvETeiK0pl1ZowQ6Bxhv-_nMmb-ooMdTorx_9wuseWPM",
+          "description": "",
+          "disabled": false
+        }
+      ],
+      "settings": {
+        "renderRequestBody": true,
+        "encodeUrl": true,
+        "followRedirects": "global",
+        "cookies": {
+          "send": true,
+          "store": true
+        },
+        "rebuildPath": true
+      }
+    },
+    {
+      "url": "https://api.spotify.com/v1/artists/0LnhY2fzptb0QEs5Q5gM7S/top-tracks",
+      "name": "top tracks laylow",
+      "meta": {
+        "id": "req_e0cca79e49e34678ad75f381fcbb6665",
+        "created": 1763631689056,
+        "modified": 1763632251449,
+        "isPrivate": false,
+        "description": "",
+        "sortKey": -1763631689056
+      },
+      "method": "GET",
+      "parameters": [
+        {
+          "id": "pair_55575ea325074b309e21bd6439a57650",
+          "name": "",
+          "value": "",
+          "description": "",
+          "disabled": false
+        }
+      ],
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/12.0.0",
+          "id": "pair_9d272836222f4930aa76d4ff45818ace"
+        },
+        {
+          "id": "pair_5d712e214c8b45eaa6f49784db4b9f14",
+          "name": "authorization",
+          "value": "Bearer BQAXVwPUPGrS9whuvpWdxOvPXf99WNKn80HQBtolsjJvs_as2ja-ey-6EMnFDLgD84Q5zz22QssPdLc5gyo6mQaQNtOK6pPMj1htodTG6OtFjscJUIYby4Z6XdOgYdMXKInOwCmmCY0",
+          "description": "",
+          "disabled": false
+        }
+      ],
+      "settings": {
+        "renderRequestBody": true,
+        "encodeUrl": true,
+        "followRedirects": "global",
+        "cookies": {
+          "send": true,
+          "store": true
+        },
+        "rebuildPath": true
+      }
+    },
+    {
+      "url": "https://api.spotify.com/v1/tracks/67Pf31pl0PfjBfUmvYNDCL?si=32fdeb1878b14bc7/",
+      "name": "maladresse laylow",
+      "meta": {
+        "id": "req_55d25e0e7b0d4e06b635e17beecafc53",
+        "created": 1763632257455,
+        "modified": 1763632342139,
+        "isPrivate": false,
+        "description": "",
+        "sortKey": -1763632257455
+      },
+      "method": "GET",
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/12.0.0",
+          "id": "pair_b3f5beb8e6b34fa3aaff618b5af433ac"
+        },
+        {
+          "id": "pair_f0cec1ffd07a426ca53530b8f78fcff1",
+          "name": "authorization",
+          "value": "Bearer BQAXVwPUPGrS9whuvpWdxOvPXf99WNKn80HQBtolsjJvs_as2ja-ey-6EMnFDLgD84Q5zz22QssPdLc5gyo6mQaQNtOK6pPMj1htodTG6OtFjscJUIYby4Z6XdOgYdMXKInOwCmmCY0",
+          "description": "",
+          "disabled": false
+        }
+      ],
+      "settings": {
+        "renderRequestBody": true,
+        "encodeUrl": true,
+        "followRedirects": "global",
+        "cookies": {
+          "send": true,
+          "store": true
+        },
+        "rebuildPath": true
+      }
+    },
+    {
+      "url": "https://api.spotify.com/v1/shows/6y1PloEyNsCNJH9vHias4T?si=d16e9552bd064ced",
+      "name": "podcast hugod\u00e9crypte",
+      "meta": {
+        "id": "req_e82469036e174622a9ccd23a9babd152",
+        "created": 1763632346343,
+        "modified": 1763633108949,
+        "isPrivate": false,
+        "description": "",
+        "sortKey": -1763632346343
+      },
+      "method": "GET",
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/12.0.0",
+          "id": "pair_cde3913f8fb645eebe5a9fe7a21678b8"
+        },
+        {
+          "id": "pair_0ca2265c45a046659d3b4cad052a9ed1",
+          "name": "Authorization",
+          "value": "Bearer BQAXVwPUPGrS9whuvpWdxOvPXf99WNKn80HQBtolsjJvs_as2ja-ey-6EMnFDLgD84Q5zz22QssPdLc5gyo6mQaQNtOK6pPMj1htodTG6OtFjscJUIYby4Z6XdOgYdMXKInOwCmmCY0",
+          "description": "",
+          "disabled": false
+        }
+      ],
+      "settings": {
+        "renderRequestBody": true,
+        "encodeUrl": true,
+        "followRedirects": "global",
+        "cookies": {
+          "send": true,
+          "store": true
+        },
+        "rebuildPath": true
+      }
+    },
+    {
+      "url": "https://api.spotify.com/v1/shows/6y1PloEyNsCNJH9vHias4T/episodes?limit=3",
+      "name": "top 3 \u00e9pisodes hugo d\u00e9crypte",
+      "meta": {
+        "id": "req_45762e0572c74b74b35634e83f671a7f",
+        "created": 1763633221491,
+        "modified": 1763634008851,
+        "isPrivate": false,
+        "description": "",
+        "sortKey": -1763633221491
+      },
+      "method": "GET",
+      "parameters": [
+        {
+          "id": "pair_9b754521fabd41a7bb6b4539b9ede721",
+          "name": "",
+          "value": "",
+          "description": "",
+          "disabled": false
+        }
+      ],
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/12.0.0",
+          "id": "pair_c76056e9079c457fb57a935a41989e4a"
+        },
+        {
+          "id": "pair_62f6f7e456df44b285b6aaab92ee46cc",
+          "name": "authorization",
+          "value": "Bearer BQAXVwPUPGrS9whuvpWdxOvPXf99WNKn80HQBtolsjJvs_as2ja-ey-6EMnFDLgD84Q5zz22QssPdLc5gyo6mQaQNtOK6pPMj1htodTG6OtFjscJUIYby4Z6XdOgYdMXKInOwCmmCY0",
+          "description": "",
+          "disabled": false
+        }
+      ],
+      "settings": {
+        "renderRequestBody": true,
+        "encodeUrl": true,
+        "followRedirects": "global",
+        "cookies": {
+          "send": true,
+          "store": true
+        },
+        "rebuildPath": true
+      }
+    },
+    {
+      "url": "https://api.spotify.com/v1/shows/6y1PloEyNsCNJH9vHias4T/episodes",
+      "name": "2ieme de hugo d\u00e9crypte",
+      "meta": {
+        "id": "req_7ba724be44cd4ffe8bee4a1ed7feeeb8",
+        "created": 1763634968255,
+        "modified": 1763635050010,
+        "isPrivate": false,
+        "description": "",
+        "sortKey": -1763634968255
+      },
+      "method": "GET",
+      "parameters": [
+        {
+          "name": "offset",
+          "value": "1",
+          "disabled": false
+        },
+        {
+          "name": "limit",
+          "value": "1",
+          "disabled": false
+        }
+      ],
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer BQAXVwPUPGrS9whuvpWdxOvPXf99WNKn80HQBtolsjJvs_as2ja-ey-6EMnFDLgD84Q5zz22QssPdLc5gyo6mQaQNtOK6pPMj1htodTG6OtFjscJUIYby4Z6XdOgYdMXKInOwCmmCY0"
+        }
+      ],
+      "settings": {
+        "renderRequestBody": true,
+        "encodeUrl": true,
+        "followRedirects": "global",
+        "cookies": {
+          "send": true,
+          "store": true
+        },
+        "rebuildPath": true
+      }
+    }
+  ],
+  "cookieJar": {
+    "name": "Default Jar",
+    "meta": {
+      "id": "jar_1b5bf380d5c57fe9659388dda178d1fe9a000f74",
+      "created": 1763370117290,
+      "modified": 1763628471406
+    },
+    "cookies": [
+      {
+        "key": "sessionid",
+        "value": "acasay0eimtal5wjnw0ozo6aaansyadt",
+        "maxAge": 86400,
+        "domain": "developer.riotgames.com",
+        "path": "/",
+        "secure": true,
+        "httpOnly": true,
+        "hostOnly": true,
+        "creation": "2025-11-17T09:15:31.079000+00:00",
+        "lastAccessed": "2025-11-17T09:15:31.079000+00:00",
+        "sameSite": "lax",
+        "id": "e89fe469-a3ca-4e04-a956-f424df9c0492"
+      },
+      {
+        "key": "__cf_bm",
+        "value": "Srt3wW5wkVZKg63hS9Q7_LiEzVHZukwSFVjMPG4Gu3U-1763371386.805694-1.0.1.1-eXdRu0wonh_ek_IBGdqNZ2z7SKmoetv.ExffCvp1CZV58Zmx9baTDyzpg3WTluMn6Fwjp.ctakuko5AyIcrTbWxQfItbk_lKUUgfaOY85bTX3yChU6.tJmfe6Ow_m9NE",
+        "domain": "api.riotgames.com",
+        "path": "/",
+        "secure": true,
+        "httpOnly": true,
+        "hostOnly": false,
+        "creation": "2025-11-17T09:23:06.797000+00:00",
+        "lastAccessed": "2025-11-17T09:23:06.797000+00:00",
+        "id": "a27fbbe3-24c8-4140-a07a-490b352a41f2"
+      },
+      {
+        "key": "__Host-device_id",
+        "value": "AQDVyDDOcJR2dy7jgQwcLfgCW8Fqv8B0JpRR5gaDcVbismC2M3lwdjBhLff0pm-svkuh7ArQik95I4RnPEY_owsbgg6LIHg_daU",
+        "maxAge": 2147483647,
+        "domain": "accounts.spotify.com",
+        "path": "/",
+        "secure": true,
+        "httpOnly": true,
+        "extensions": [
+          "Version=1"
+        ],
+        "hostOnly": true,
+        "creation": "2025-11-19T13:03:34.665000+00:00",
+        "lastAccessed": "2025-11-19T13:03:34.665000+00:00",
+        "sameSite": "lax",
+        "id": "4c838ba2-b30a-41e5-bb51-b64eeeab7013"
+      },
+      {
+        "key": "__Host-sp_csrf_sid",
+        "value": "1ff168334b4fd3b491cb52bd25721cb3a5c4d0d004cf5da2cd9b855382867eec",
+        "maxAge": 3600,
+        "domain": "accounts.spotify.com",
+        "path": "/",
+        "secure": true,
+        "httpOnly": true,
+        "hostOnly": true,
+        "creation": "2025-11-19T13:03:41.430000+00:00",
+        "lastAccessed": "2025-11-19T13:03:49.934000+00:00",
+        "sameSite": "lax",
+        "id": "925a7e7a-7cea-4e11-8bec-556da8c1603c"
+      },
+      {
+        "key": "sp_m",
+        "value": "fr",
+        "maxAge": 115516800,
+        "domain": "spotify.com",
+        "path": "/",
+        "secure": true,
+        "httpOnly": true,
+        "hostOnly": false,
+        "creation": "2025-11-19T13:04:25.590000+00:00",
+        "lastAccessed": "2025-11-19T13:04:25.590000+00:00",
+        "sameSite": "lax",
+        "id": "b0d94ccc-8d04-4bd0-928b-3205a1803714"
+      },
+      {
+        "key": "sp_t",
+        "value": "cba77a41-fadc-49fb-a676-f890497c771d",
+        "maxAge": 31536000,
+        "domain": "spotify.com",
+        "path": "/",
+        "secure": true,
+        "hostOnly": false,
+        "creation": "2025-11-19T13:04:25.590000+00:00",
+        "lastAccessed": "2025-11-19T13:04:25.590000+00:00",
+        "id": "4b767052-bc9c-4d6a-bbfb-a762a5f2a85b"
+      },
+      {
+        "key": "sp_new",
+        "value": "1",
+        "maxAge": 86400,
+        "domain": "spotify.com",
+        "path": "/",
+        "secure": true,
+        "hostOnly": false,
+        "creation": "2025-11-19T13:04:25.590000+00:00",
+        "lastAccessed": "2025-11-19T13:04:25.590000+00:00",
+        "id": "50a1c2c3-e0d0-43d3-955c-4efafc74ab31"
+      },
+      {
+        "key": "sp_landing",
+        "value": "https%3A%2F%2Fwww.spotify.com%2Ffr%2Fapi%2F",
+        "maxAge": 86400,
+        "domain": "spotify.com",
+        "path": "/",
+        "secure": true,
+        "httpOnly": true,
+        "hostOnly": false,
+        "creation": "2025-11-19T13:04:25.590000+00:00",
+        "lastAccessed": "2025-11-19T13:04:25.590000+00:00",
+        "id": "cb44dff5-2f12-4407-ab9c-00dbb4a3d474"
+      },
+      {
+        "key": "sp_tr",
+        "value": "false",
+        "domain": "accounts.spotify.com",
+        "path": "/",
+        "secure": true,
+        "extensions": [
+          "Version=1"
+        ],
+        "hostOnly": false,
+        "creation": "2025-11-20T08:47:51.404000+00:00",
+        "lastAccessed": "2025-11-20T08:47:51.404000+00:00",
+        "sameSite": "lax",
+        "id": "f3e5fc2c-84f3-4447-8926-a8b9df8f526e"
+      }
+    ]
+  },
+  "environments": {
+    "name": "Base Environment",
+    "meta": {
+      "id": "env_1b5bf380d5c57fe9659388dda178d1fe9a000f74",
+      "created": 1763370117288,
+      "modified": 1763370117288,
+      "isPrivate": false
+    }
+  }
+}
